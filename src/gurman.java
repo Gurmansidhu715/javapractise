@@ -19,6 +19,6 @@ public class gurman
     public static void main(String[] args)
     {
         gurman1 rect1=new gurman1();
-        System.out.println("Area of rectangle:"+rect1.area());
+        System.out.println("Area of rectangle is:"+rect1.area());
     }
 }
